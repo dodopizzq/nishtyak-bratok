@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dodopizzq.github.io/nishtyak-bratok/sitemap.xml
